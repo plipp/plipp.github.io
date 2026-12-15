@@ -5,14 +5,16 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit"
   },
   "dependencies": {
     "vue": "^3.5.47"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.1.1",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.3"
+    "typescript": "^6.0.3",
+    "vite": "^8.4.3",
+    "vue-tsc": "^3.4.1"
   }
 }
