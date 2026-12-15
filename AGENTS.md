@@ -4,7 +4,7 @@
 
 - `npm ci`: install the locked dependencies.
 - `npm run dev`: start the Vite development server.
-- `npm run lint`: lint JavaScript, TypeScript, and Vue files with ESLint.
+- `npm run lint`: lint JavaScript, TypeScript, and Vue files with ESLint; Vue recommended and TypeScript strict type-aware rules are enabled, and warnings fail.
 - `npm test`: run the Node test suite; run one test with `node --test tests/data.test.js`.
 - `npm run typecheck`: check TypeScript and Vue SFCs with `vue-tsc`.
 - `npm run build`: create the production site in `dist/`.

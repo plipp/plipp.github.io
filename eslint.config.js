@@ -5,7 +5,7 @@ import pluginVue from 'eslint-plugin-vue'
 
 export default withVueTs(
   js.configs.recommended,
-  pluginVue.configs['flat/essential'],
-  vueTsConfigs.recommended,
+  pluginVue.configs['flat/recommended'],
+  vueTsConfigs.strictTypeChecked,
   globalIgnores(['dist/**']),
 )
