@@ -9,7 +9,7 @@ export const eras = [
   { years: '1995 to 2004', tech: 'C/C++, Java, enterprise platforms', where: 'Siemens, iXOS, FAST' },
   { years: '2004 to 2014', tech: 'Java, Spring, REST APIs, web and mobile web', where: 'Biotronik, Immobilien Scout' },
   { years: '2014 to 2019', tech: 'Scala, Python, AWS, Docker, Kubernetes', where: 'E-POST, Zalando, neuland' },
-  { years: '2019 to today', tech: 'Spring Boot, Kotlin, Vue 3, Terraform, AI-assisted development', where: 'idealo, Gropyus, Cornelsen' },
+  { years: '2019 to today', tech: 'Spring Boot, Vue 3, Playwright, Terraform, AI-assisted development', where: 'idealo, Gropyus, Cornelsen' },
 ]
 
 export const roles = [
@@ -20,7 +20,7 @@ export const roles = [
     points: [
       'Build the Spring Boot 4 / Java backend with Flowable as the process engine',
       'Build the Vue 3 frontend',
-      'Automate the cloud infrastructure setup with Terraform',
+      'Automate CorFlow UI tests using Playwright',
     ],
   },
   {
