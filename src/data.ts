@@ -12,14 +12,13 @@ export const eras = [
   { years: '2019 to today', tech: 'Spring Boot, Kotlin, Vue 3, Terraform, AI-assisted development', where: 'idealo, Gropyus, Cornelsen' },
 ]
 
-// TODO: add one measurable result per role (time saved, scale, adoption).
 export const roles = [
   {
     company: 'Cornelsen Verlags GmbH', url: 'https://www.cornelsen.de/',
     title: 'Senior Software Engineer', period: '2021 to today',
     summary: 'CorFlow is Cornelsen\u2019s internal process management system. About 400 people use it, usually only every few months, so it has to be clear without training.',
     points: [
-      'Build the Spring Boot 3 / Java backend with Flowable as the process engine',
+      'Build the Spring Boot 4 / Java backend with Flowable as the process engine',
       'Build the Vue 3 frontend',
       'Automate the cloud infrastructure setup with Terraform',
     ],
@@ -52,7 +51,6 @@ export const earlier = [
   { years: '1995 to 2007', company: 'Siemens, iXOS, FAST, Biotronik', what: 'C/C++ and Java platforms, a document management framework, enterprise search services' },
 ]
 
-// TODO: add numbers (teams reached, talks given, adoption) if you have them.
 export const guild = {
   title: 'Cornelsen AI Guild',
   period: 'Since 2025',
